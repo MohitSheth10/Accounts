@@ -1,18 +1,18 @@
 # 🏧 ATM Simulation Program
 
-A lightweight **Python ATM simulator** that lets users create accounts, set secure 6-digit PINs, and log in using local file-based storage.
-Built with a focus on simplicity, input validation, and basic security logic.
+A **Python ATM simulator** where users create accounts, set 6-digit PINs and log in, with each account saved to a local file.
+Includes input validation and a 3-attempt PIN limit.
 
 ---
 
 ## ⚙️ Features
 
-- 🆕 **Account Creation** — Create a new account under your name
-- 🔐 **PIN Verification** — 6-digit numeric PIN, entered twice to confirm
-- 🔄 **PIN Reset** — Option to change your PIN after a wrong attempt
-- 🚪 **Attempt Limit** — Logs you out after 3 incorrect PIN attempts
-- 💾 **Local File Storage** — Each account is saved as its own `.txt` file, right next to the script (works on any computer, no setup)
-- ⚠️ **Error Handling** — Uses `try` / `except` to reject non-numeric input and wrong-length PINs
+- 🆕 **Account Creation**: Create a new account under your name
+- 🔐 **PIN Verification**: 6-digit numeric PIN, entered twice to confirm
+- 🔄 **PIN Reset**: Option to change your PIN after a wrong attempt
+- 🚪 **Attempt Limit**: Logs you out after 3 incorrect PIN attempts
+- 💾 **Local File Storage**: Each account is saved as its own `.txt` file, right next to the script (works on any computer, no setup)
+- ⚠️ **Error Handling**: Uses `try` / `except` to reject non-numeric input and wrong-length PINs
 
 ---
 
