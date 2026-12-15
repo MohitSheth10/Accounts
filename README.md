@@ -43,3 +43,5 @@ Includes input validation and a 3-attempt PIN limit.
 - 🔒 Store PINs hashed instead of as plain text
 
 > ⚠️ This is a learning project. PINs are stored as plain text, so don't use a real PIN.
+
+To remove an account, delete its `.txt` file from the script's folder.
